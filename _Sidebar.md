@@ -1,6 +1,6 @@
 **Overview**
 
-* [Home](https://github.com/Bralmar/BB2490_Project17/wiki) 
+* [Home](https://github.com/Bralmar/appbio17/wiki) 
 
 **December**
 
