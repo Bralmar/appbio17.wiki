@@ -6,3 +6,4 @@ Welcome to my project lab diary. Here I will post updates regarding our project 
 ### Link to lab notebooks
 
 ### Project Repo
+[Repo](https://github.com/Bralmar/appbio17/tree/master/Project)
