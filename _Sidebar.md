@@ -9,6 +9,7 @@
 * [19-12-2017](https://github.com/Bralmar/appbio17/wiki/19-12-2017)
 * [21-12-2017](https://github.com/Bralmar/appbio17/wiki/21-12-2017)
 * [26-12-2017](https://github.com/Bralmar/appbio17/wiki/26-12-2017)
+* [28-12-2017](https://github.com/Bralmar/appbio17/wiki/28-12-2017)
 
 **January**
 
